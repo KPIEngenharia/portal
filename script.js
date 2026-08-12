@@ -5,6 +5,9 @@
 (function () {
   "use strict";
 
+  // Deploy check — agar console mein ye line dikhe to nayi file server par pahunch gayi.
+  console.log("DEPLOY TEST 1");
+
   /* ---- Backend API base URL ----
      Uses localhost during local development and the deployed backend in production.
      Override anytime by setting window.API_BASE_URL before this script loads. */
